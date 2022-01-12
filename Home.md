@@ -5,3 +5,4 @@ Algumas das soluções que fiz ao longo do tempo e que lembrei de guardar.
 # Python & OpenCV
 > ## Conectar e exibir uma webcam
 > ## Detectar um rosto em uma imagem
+> ## Detectar uma ou mais mãos uma uma imagem
