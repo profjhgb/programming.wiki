@@ -17,6 +17,8 @@ No código aparecem citações a landmarks de mãos e rostos, referenciados rapi
 
 image::https://google.github.io/mediapipe/images/mobile/hand_landmarks.png[Pontos detectados em uma mão] 
 
+***
+
 Ou então, você pode fazer uma câmera acompanhar uma imagem, mantendo fixo um dos mais de 400 pontos detectáveis em um rosto humano.
 
 ***
