@@ -9,6 +9,8 @@ Espero que curtam tanto quanto curti ao adaptar os códigos.
 
 O código foi testado em MacOS Monterey e Manjaro Linux, ambos rodando Pycharm Community Edition. Sinto muito: não uso Windows há muitos anos e não testei nesse sistema operacional.
 
+Está comentado o máximo possível e espero que seja útil a quem deseja iniciar sua aventura com OpenCV usando, por exemplo, Python. Claro que tudo aqui pode ser codificado em C ou qualquer outra linguagem (https://docs.opencv.org/4.x/d0/de3/tutorial_py_intro.html[veja algumas aqui]) com suporte adequado. 
+
 
 Links úteis:
 
