@@ -31,8 +31,6 @@ https://github.com/profjhgb/programming/blob/main/face_hands_detection.py[Aqui e
 
 Divirta-se e chame se tiver alguma dúvida ou comentário.
 
-***
-
 Prof. João Henrique (eu@profjh.com.br)
 
 ***
