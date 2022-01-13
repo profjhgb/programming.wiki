@@ -13,3 +13,4 @@ O código foi testado em MacOS Monterey e Manjaro Linux, ambos rodando Pycharm C
 Links úteis:
 
 * Real-time Facial Surface Geometry from Monocular Video on Mobile GPUs (https://arxiv.org/abs/1907.06724[acesse])
+* Oi
