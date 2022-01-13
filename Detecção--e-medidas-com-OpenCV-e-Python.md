@@ -17,6 +17,8 @@ image::https://google.github.io/mediapipe/images/mobile/hand_landmarks.png[Ponto
 
 
 
+***
+
 Ou então, você pode fazer uma câmera acompanhar uma imagem, mantendo fixo um dos mais de 400 pontos detectáveis em um rosto humano.
 
 image::https://google.github.io/mediapipe/images/attention_mesh_architecture.png[Landmarks de rosto]
