@@ -1,0 +1,10 @@
+Oi, pessoas!
+Tudo o que fiz nos últimos anos foi compartilhado com meus alunos, mas agora quero compartilhar o que guardei - e o que criar - com todos os interessados.
+
+O código aqui não é completamente de minha autoria, e não vejo nenhum problema em adaptar códigos de terceiros e citar a criação de outras pessoas.
+
+Afinal, não criamos novas teorias, presentes em livros didáticos, que transmitimos a nossos alunos nesses anos todos. Portanto, agradeço a Murtaza Hassan (contact@murtazahassan.com) por uma parte do código que explico aqui, a pedidos.
+
+Espero que curtam tanto quanto curti ao adaptar os códigos.
+
+O código foi testado em macOS Monterey e Manjaro Linux, ambos rodando Pycharm Community Edition. Sinto muito: não uso Windows há muitos anos e não testei nesse sistema operacional.
