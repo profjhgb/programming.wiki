@@ -7,4 +7,4 @@ Afinal, não criamos novas teorias, presentes em livros didáticos, que transmit
 
 Espero que curtam tanto quanto curti ao adaptar os códigos.
 
-O código foi testado em macOS Monterey e Manjaro Linux, ambos rodando Pycharm Community Edition. Sinto muito: não uso Windows há muitos anos e não testei nesse sistema operacional.
+O código foi testado em MacOS Monterey e Manjaro Linux, ambos rodando Pycharm Community Edition. Sinto muito: não uso Windows há muitos anos e não testei nesse sistema operacional.
