@@ -13,6 +13,7 @@ Está comentado o máximo possível e espero que seja útil a quem deseja inicia
 
 No código aparecem citações a landmarks de mãos e rostos, referenciados rapidamente nas imagens a seguir:
 
+[Landmark de mãos]
 image::https://google.github.io/mediapipe/images/mobile/hand_landmarks.png[Pontos detectados em uma mão] 
 
 Links úteis:
