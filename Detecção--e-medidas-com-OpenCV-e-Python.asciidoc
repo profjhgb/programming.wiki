@@ -27,6 +27,10 @@ image::https://google.github.io/mediapipe/images/attention_mesh_architecture.png
 
 ***
 
+https://github.com/profjhgb/programming/blob/main/face_hands_detection.py[Aqui está o link para o código!]
+
+Divirta-se e chame se tiver alguma dúvida ou comentário.
+
 Links úteis:
 
 * Real-time Facial Surface Geometry from Monocular Video on Mobile GPUs (https://arxiv.org/abs/1907.06724[acesse])
