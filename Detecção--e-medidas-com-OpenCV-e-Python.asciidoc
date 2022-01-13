@@ -11,6 +11,9 @@ O código foi testado em MacOS Monterey e Manjaro Linux, ambos rodando Pycharm C
 
 Está comentado o máximo possível e espero que seja útil a quem deseja iniciar sua aventura com OpenCV usando, por exemplo, Python. Claro que tudo aqui pode ser codificado em C ou qualquer outra linguagem (https://docs.opencv.org/4.x/d0/de3/tutorial_py_intro.html[veja algumas aqui]) com suporte adequado. 
 
+No código aparecem citações a landmarks de mãos e rostos, referenciados rapidamente nas imagens a seguir:
+
+image::https://google.github.io/mediapipe/images/mobile/hand_landmarks.png[Pontos detectados em uma mão] 
 
 Links úteis:
 
